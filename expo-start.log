@@ -1,0 +1,12 @@
+
+> kyau-lost-and-found@1.0.0 start:clear
+> set EXPO_NO_TELEMETRY=1&& expo start --clear
+
+Starting project at E:\Projects\kyau-lost-and-found
+Using src/app as the root directory for Expo Router.
+React Compiler enabled
+Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+ INFO  Launching DevTools...
